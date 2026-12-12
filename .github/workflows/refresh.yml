@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-            - run: python scripts/build_clash.py --country JP --out jp-raw.yaml --top-n 8
+      - run: python scripts/build_clash.py --country JP --out jp-raw.yaml --top-n 8
       - name: chain
         run: |
           cat > /tmp/chain.py <<'PY'
